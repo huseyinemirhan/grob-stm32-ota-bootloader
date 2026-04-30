@@ -1,2 +1,2 @@
-# grob-stm32-ota-bootloader
-A minimal STM32 OTA bootloader using LoRa over UART
+# GROB - Genuinely Risky Over the air Bootloader
+A minimal STM32 OTA bootloader project using LoRa over UART
